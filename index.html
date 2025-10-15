@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio Trindade | Desenvolvedor Front-end</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Monoton&family=Montserrat:wght@300;400;600;800&display=swap">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Loader Inicial -->
+    <div id="loader">
+        <div class="loader-content">
+            <div class="loader-spinner"></div>
+            <p>Carregando portfólio...</p>
+        </div>
+    </div>
+
+    <!-- Cursor Personalizado -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <!-- Partículas -->
+    <div id="particles-js"></div>
+
+    <div class="main-container">
+        <!-- Cabeçalho -->
+        <header class="top-header">
+            <h1 class="top-title">Portfólio Trindade</h1>
+            <nav class="top-navigation">
+                <a href="#about" class="top-nav-item">Sobre Mim</a>
+                <a href="#projects" class="top-nav-item">Projetos</a>
+                <a href="#gallery" class="top-nav-item">Galeria</a>
+                <a href="#contact" class="top-nav-item">Contato</a>
+            </nav>
+            <button class="mobile-menu-toggle" aria-label="Abrir menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </header>
+
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <div class="hero-content">
+                <div class="main-title-block">
+                    <h2 class="main-title">Portfólio<br>Trindade</h2>
+                </div>
+
+                <div class="hero-photos">
+                    <div class="main-photo-container">
+                        <img src="./assents/fotos/Captura de tela 2025-09-21 093809.jpg" alt="Foto principal de Trindade" class="main-photo">
+                    </div>
+                    <div class="side-photos">
+                        <img src="./assents/fotos/Captura de tela 2025-09-21 093939.jpg" alt="Foto de perfil de Trindade" class="side-photo">
+                        <img src="./assents/fotos/Captura de tela 2025-09-21 094002.jpg" alt="Close-up de Trindade" class="side-photo">
+                    </div>
+                </div>
+            </div>
+            
+            <div class="scroll-indicator">
+                <span>Scroll</span>
+                <div class="scroll-line"></div>
+            </div>
+        </section>
+
+        <!-- Conteúdo Principal -->
+        <main>
+            <!-- Sobre Mim -->
+            <section id="about" class="portfolio-section">
+                <div class="section-header">
+                    <h2>Sobre Mim</h2>
+                    <div class="section-divider"></div>
+                </div>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p>sou estudante na área de TI a cerca de 1 ano e meio,e procuro me desenvolver melhor na área de front-end e UI/UX design por que gosto da ideia de transformar meus design's e aparencias funcionais e acessiveis aos outros</p>
+                        <p>não ironicamente aqui voce verá alguns projetos,sites,wireframes e designs de minha autoria</p>
+                    </div>
+                    
+                    <div class="skills-container">
+                        <h3>Habilidades Técnicas</h3>
+                        <div class="skills-grid">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>HTML5/CSS3</span>
+                                    <span>95%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-width="95%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>JavaScript</span>
+                                    <span>90%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-width="90%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>React</span>
+                                    <span>85%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-width="85%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>UI/UX Design</span>
+                                    <span>80%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-width="80%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Projetos -->
+            <section id="projects" class="portfolio-section">
+                <div class="section-header">
+                    <h2>Meus Projetos</h2>
+                    <div class="section-divider"></div>
+                </div>
+                <div class="projects-list">
+                    <div class="project-item">
+                        <div class="project-image">
+                            <img src="./assents/Captura de tela 2025-09-21 093939.jpg" alt="Projeto E-commerce">
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="#" class="project-link"><i class="fas fa-eye"></i></a>
+                                    <a href="#" class="project-link"><i class="fab fa-github"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3>Plataforma E-commerce</h3>
+                            <p>Plataforma completa de e-commerce com carrinho de compras, sistema de pagamento e painel administrativo.</p>
+                            <div class="project-tech">
+                                <span>React</span>
+                                <span>Node.js</span>
+                                <span>MongoDB</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="project-item">
+                        <div class="project-image">
+                            <img src="./assents/Captura de tela 2025-09-21 093939.jpg" alt="Projeto App de Tarefas">
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="#" class="project-link"><i class="fas fa-eye"></i></a>
+                                    <a href="#" class="project-link"><i class="fab fa-github"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3>App de Gerenciamento de Tarefas</h3>
+                            <p>Aplicativo para gerenciamento de tarefas com arrastar e soltar, categorias e lembretes.</p>
+                            <div class="project-tech">
+                                <span>Vue.js</span>
+                                <span>Firebase</span>
+                                <span>CSS3</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="project-item">
+                        <div class="project-image">
+                            <img src="./assents/Captura de tela 2025-09-21 093939.jpg" alt="Projeto Dashboard">
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="#" class="project-link"><i class="fas fa-eye"></i></a>
+                                    <a href="#" class="project-link"><i class="fab fa-github"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3>Dashboard de Analytics</h3>
+                            <p>Dashboard interativo para visualização de dados com gráficos em tempo real e relatórios personalizáveis.</p>
+                            <div class="project-tech">
+                                <span>JavaScript</span>
+                                <span>Chart.js</span>
+                                <span>API REST</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Galeria -->
+        <main style="padding-top: 120px;">
+            <!-- Galeria -->
+        <main style="padding-top: 120px;">
+            <section id="gallery" class="portfolio-section">
+                <div class="section-header">
+                    <h2>Galeria de Trabalhos</h2>
+                    <div class="section-divider"></div>
+                    <p class="section-subtitle">Explore meus wireframes, apresentações e artes autorais</p>
+                </div>
+
+                <!-- Filtros de Categoria -->
+                <div class="gallery-filters">
+                    <button class="filter-btn active" data-filter="all">Todos</button>
+                    <button class="filter-btn" data-filter="wireframes">Wireframes</button>
+                    <button class="filter-btn" data-filter="apresentacoes">Apresentações</button>
+                    <button class="filter-btn" data-filter="artes">Artes Autorais</button>
+                </div>
+
+                <div class="gallery-grid">
+                    <!-- Apresentações -->
+                    <div class="gallery-item" data-category="apresentacoes">
+                        <div class="gallery-image-container">
+                            <img src="./assents/apresentações/apresentação1.jpg" alt="Apresentação Projeto 1">
+                            <div class="gallery-overlay">
+                                <div class="gallery-actions">
+                                    <a href="https://www.canva.com/design/DAGxS7XqPZw/AcugH8i5V1CHbkG0IXQtZw/edit?utm_content=DAGxS7XqPZw&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton" 
+                                       class="preview-btn" 
+                                       data-type="apresentacao" 
+                                       data-title="Apresentação Projeto 1" 
+                                       data-image="./assents/apresentações/apresentação1.jpg"
+                                       data-link="https://www.canva.com/design/DAGxS7XqPZw/AcugH8i5V1CHbkG0IXQtZw/edit?utm_content=DAGxS7XqPZw&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton">
+                                        <i class="fas fa-eye"></i> Visualizar
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="gallery-info">
+                            <h3>Pitch Deck - Startup Tech</h3>
+                            <p>Apresentação para investidores</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="apresentacoes">
+                        <div class="gallery-image-container">
+                            <img src="./assents/apresentações/apresentação2.jpg" alt="Apresentação Projeto 2">
+                            <div class="gallery-overlay">
+                                <div class="gallery-actions">
+                                    <a href="https://www.canva.com/design/DAGUKRX2Hsw/kxobQnYVYwC9OEwnoRIFFw/edit?utm_content=DAGUKRX2Hsw&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton" 
+                                       class="preview-btn" 
+                                       data-type="apresentacao" 
+                                       data-title="Apresentação Projeto 2" 
+                                       data-image="./assents/apresentações/apresentação2.jpg"
+                                       data-link="https://www.canva.com/design/DAGUKRX2Hsw/kxobQnYVYwC9OEwnoRIFFw/edit?utm_content=DAGUKRX2Hsw&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton">
+                                        <i class="fas fa-eye"></i> Visualizar
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="gallery-info">
+                            <h3>Portfólio Corporativo</h3>
+                            <p>Design para cliente corporativo</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="apresentacoes">
+                        <div class="gallery-image-container">
+                            <img src="./assents/apresentações/apresentação3.jpg" alt="Apresentação Projeto 3">
+                            <div class="gallery-overlay">
+                                <div class="gallery-actions">
+                                    <a href="https://www.canva.com/design/DAGqXKWyLkQ/7y3Mfw8Fzo4WxFO2HxRMyQ/edit?utm_content=DAGqXKWyLkQ&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton" 
+                                       class="preview-btn" 
+                                       data-type="apresentacao" 
+                                       data-title="Apresentação Projeto 3" 
+                                       data-image="./assents/apresentações/apresentação3.jpg"
+                                       data-link="https://www.canva.com/design/DAGqXKWyLkQ/7y3Mfw8Fzo4WxFO2HxRMyQ/edit?utm_content=DAGqXKWyLkQ&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton">
+                                        <i class="fas fa-eye"></i> Visualizar
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="gallery-info">
+                            <h3>Relatório Anual</h3>
+                            <p>Elementos visuais para relatório corporativo</p>
+                        </div>
+                    </div>
+
+                    <!-- Wireframes -->
+                    <div class="gallery-item" data-category="wireframes">
+                        <div class="gallery-image-container">
+                            <img src="./assents/wireframes/wireframe1.jpg" alt="Wireframe Projeto 1">
+                            <div class="gallery-overlay">
+                                <div class="gallery-actions">
+                                    <a href="https://www.canva.com/design/DAGzAYLET80/UBcjC53PcROmS367sX1nYQ/edit?utm_content=DAGzAYLET80&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton" 
+                                       class="preview-btn" 
+                                       data-type="wireframe" 
+                                       data-title="Wireframe Projeto 1" 
+                                       data-image="./assents/wireframes/wireframe1.jpg"
+                                       data-link="https://www.canva.com/design/DAGzAYLET80/UBcjC53PcROmS367sX1nYQ/edit?utm_content=DAGzAYLET80&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton">
+                                        <i class="fas fa-eye"></i> Visualizar
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="gallery-info">
+                            <h3>App Mobile</h3>
+                            <p>Design inicial para aplicativo</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="wireframes">
+                        <div class="gallery-image-container">
+                            <img src="./assents/wireframes/wireframe2.jpg" alt="Wireframe Projeto 2">
+                            <div class="gallery-overlay">
+                                <div class="gallery-actions">
+                                    <a href="https://www.canva.com/design/DAGzkvMmj_8/MjiolYpyfpHgAUxwElH-OA/edit?utm_content=DAGzkvMmj_8&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton" 
+                                       class="preview-btn" 
+                                       data-type="wireframe" 
+                                       data-title="Wireframe Projeto 2" 
+                                       data-image="./assents/wireframes/wireframe2.jpg"
+                                       data-link="https://www.canva.com/design/DAGzkvMmj_8/MjiolYpyfpHgAUxwElH-OA/edit?utm_content=DAGzkvMmj_8&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton">
+                                        <i class="fas fa-eye"></i> Visualizar
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="gallery-info">
+                            <h3>Plataforma Web</h3>
+                            <p>Layout responsivo para website</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="wireframes">
+                        <div class="gallery-image-container">
+                            <img src="./assents/wireframes/wireframe3.jpg" alt="Wireframe Projeto 3">
+                            <div class="gallery-overlay">
+                                <div class="gallery-actions">
+                                    <a href="https://www.canva.com/design/DAGgfy89exs/EFV2SJxWtFeLThA0d3mrpQ/edit?utm_content=DAGgfy89exs&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton" 
+                                       class="preview-btn" 
+                                       data-type="wireframe" 
+                                       data-title="Wireframe Projeto 3" 
+                                       data-image="./assents/wireframes/wireframe3.jpg"
+                                       data-link="https://www.canva.com/design/DAGgfy89exs/EFV2SJxWtFeLThA0d3mrpQ/edit?utm_content=DAGgfy89exs&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton">
+                                        <i class="fas fa-eye"></i> Visualizar
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="gallery-info">
+                            <h3>Dashboard Admin</h3>
+                            <p>Estrutura para painel administrativo</p>
+                        </div>
+                    </div>
+
+                    <!-- Artes Autorais -->
+                    <div class="gallery-item" data-category="artes">
+                        <div class="gallery-image-container">
+                            <img src="./assents/desenhos/desenho6.jpg" alt="Arte Autoral 1">
+                            <div class="gallery-overlay">
+                                <div class="gallery-actions">
+                                    <a href="#" 
+                                       class="preview-btn" 
+                                       data-type="arte" 
+                                       data-title="Composição Abstrata" 
+                                       data-image="./assents/desenhos/desenho6.jpg">
+                                        <i class="fas fa-eye"></i> Visualizar
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="gallery-info">
+                            <h3>Composição Abstrata</h3>
+                            <p>Técnica mista digital, 2023</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="artes">
+                        <div class="gallery-image-container">
+                            <img src="./assents/desenhos/desenho2.jpg" alt="Arte Autoral 2">
+                            <div class="gallery-overlay">
+                                <div class="gallery-actions">
+                                    <a href="#" 
+                                       class="preview-btn" 
+                                       data-type="arte" 
+                                       data-title="Retrato Digital" 
+                                       data-image="./assents/desenhos/desenho2.jpg">
+                                        <i class="fas fa-eye"></i> Visualizar
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="gallery-info">
+                            <h3>Retrato Digital</h3>
+                            <p>Ilustração vetorial, 2023</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="artes">
+                        <div class="gallery-image-container">
+                            <img src="./assents/desenhos/desenho3.jpg" alt="Arte Autoral 3">
+                            <div class="gallery-overlay">
+                                <div class="gallery-actions">
+                                    <a href="#" 
+                                       class="preview-btn" 
+                                       data-type="arte" 
+                                       data-title="Paisagem Urbana" 
+                                       data-image="./assents/desenhos/desenho3.jpg">
+                                        <i class="fas fa-eye"></i> Visualizar
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="gallery-info">
+                            <h3>Paisagem Urbana</h3>
+                            <p>Pintura digital, 2023</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="artes">
+                        <div class="gallery-image-container">
+                            <img src="./assents/desenhos/desenho4.jpg" alt="Arte Autoral 4">
+                            <div class="gallery-overlay">
+                                <div class="gallery-actions">
+                                    <a href="#" 
+                                       class="preview-btn" 
+                                       data-type="arte" 
+                                       data-title="Pattern Geométrico" 
+                                       data-image="./assents/desenhos/desenho4.jpg">
+                                        <i class="fas fa-eye"></i> Visualizar
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="gallery-info">
+                            <h3>Pattern Geométrico</h3>
+                            <p>Design de superfície, 2023</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="artes">
+                        <div class="gallery-image-container">
+                            <img src="./assents/desenhos/desenho5.jpg" alt="Arte Autoral 5">
+                            <div class="gallery-overlay">
+                                <div class="gallery-actions">
+                                    <a href="#" 
+                                       class="preview-btn" 
+                                       data-type="arte" 
+                                       data-title="Ilustração Conceitual" 
+                                       data-image="./assents/desenhos/desenho5.jpg">
+                                        <i class="fas fa-eye"></i> Visualizar
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="gallery-info">
+                            <h3>Ilustração Conceitual</h3>
+                            <p>Concept art, 2023</p>
+                        </div>
+                    </div>
+                    
+                </div>
+
+                <!-- Link para Pinterest -->
+                <div class="pinterest-section">
+                    <div class="pinterest-container">
+                        <i class="fab fa-pinterest"></i>
+                        <h3>Veja mais referências no meu Pinterest</h3>
+                        <p>Coleção de inspirações e referências visuais que influenciam meu trabalho</p>
+                        <a href="https://br.pinterest.com/TrindadeDesigner/" target="_blank" class="pinterest-link">
+                            Acessar Pinterest <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="site-footer">
+            <div class="footer-content">
+                <div class="footer-social">
+                    <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-behance"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-dribbble"></i></a>
+                    <a href="https://br.pinterest.com/TrindadeDesigner/" target="_blank" class="social-link"><i class="fab fa-pinterest"></i></a>
+                </div>
+                <p>&copy; 2023 Portfólio Trindade. Todos os direitos reservados.</p>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Modal de Visualização -->
+    <div id="preview-modal" class="modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <div class="modal-body">
+                <img id="modal-image" src="" alt="">
+                <div class="modal-info">
+                    <h3 id="modal-title"></h3>
+                    <p id="modal-description"></p>
+                    <div class="modal-actions">
+                        <a href="#" id="modal-external-link" target="_blank" class="modal-btn">
+                            <i class="fas fa-external-link-alt"></i> Ver no Canva
+                        </a>
+                        <button id="modal-close-btn" class="modal-btn secondary">
+                            <i class="fas fa-times"></i> Fechar
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+            </section>
+        </main>
+
+            <!-- Contato -->
+            <section id="contact" class="portfolio-section">
+                <div class="section-header">
+                    <h2>Contato</h2>
+                    <div class="section-divider"></div>
+                </div>
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h3>Email</h3>
+                                <p>contato@trindade.dev</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h3>Telefone</h3>
+                                <p>+55 (11) 99999-9999</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h3>Localização</h3>
+                                <p>São Paulo, Brasil</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <form class="contact-form">
+                        <div class="form-group">
+                            <input type="text" placeholder="Seu nome" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Seu email" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Sua mensagem" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn">Enviar Mensagem</button>
+                    </form>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="site-footer">
+            <div class="footer-content">
+                <div class="footer-social">
+                    <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-behance"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-dribbble"></i></a>
+                </div>
+                <p>&copy; 2023 Portfólio Trindade. Todos os direitos reservados.</p>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Modal de Visualização -->
+    <div id="preview-modal" class="modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <div class="modal-body">
+                <img id="modal-image" src="" alt="">
+                <div class="modal-info">
+                    <h3 id="modal-title"></h3>
+                    <p id="modal-description"></p>
+                    <div class="modal-actions">
+                        <a href="#" id="modal-external-link" target="_blank" class="modal-btn">
+                            <i class="fas fa-external-link-alt"></i> Ver no Canva
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="js/main.js"></script>
+</body>
+</html>
